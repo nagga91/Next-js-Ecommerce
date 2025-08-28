@@ -1,0 +1,16 @@
+{
+    "users":[
+        {
+            "name":"John Doe",
+            "email":"johndoe@gmail.com",
+            "password":"john123",
+            "role":"admin"
+        },
+        {
+             "name":"Jane Doe",
+            "email":"janedoe@gmail.com",
+            "password":"jane123",
+            "role":"client"
+        }
+    ]
+}
